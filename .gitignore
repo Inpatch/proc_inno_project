@@ -1,0 +1,7 @@
+# Ignore eviroments
+.venv
+venv
+enviroment
+
+data_set/*
+!data_set/super_store
